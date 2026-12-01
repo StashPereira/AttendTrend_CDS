@@ -1,8 +1,6 @@
 
 const API_BASE_URL = (
-  (import.meta as ImportMeta & {
-    env: { VITE_API_URL?: string };
-  }).env.VITE_API_URL || ""
+  (import.meta as any).env?.VITE_API_URL || ""
 ).replace(/\/$/, "");
 
 function apiUrl(path: string) {
